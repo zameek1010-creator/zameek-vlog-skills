@@ -28,6 +28,37 @@ Today's video topic: **Singapore Chicken Fried Rice**
   - TikTok: https://www.tiktok.com/@zameek
   - YouTube: https://www.youtube.com/@ZAMEEKVLOG
 
+## Skills used today - 25 December 2026
+
+Today's video topic: **Mexican Chicken Fried Rice**
+
+- **Duplicate check first** - checking YouTube and TikTok before posting, so the same recipe is not uploaded twice.
+- **Sinhala script reuse** - reusing the prepared Sinhala script for the Mexican chicken fried rice recipe.
+- **Male voice narration** - using the prepared male voiceover for the video.
+- **Video editing fallback** - building a vertical 720x1280 stills zoom-and-pan version with the exact voiceover when motion video generation was unavailable.
+- **Thumbnail** - using the prepared thumbnail for the video.
+- **TikTok upload** - publishing the Mexican Chicken Fried Rice video on TikTok @zameek.
+- **Instagram recipe post** - publishing Sri Lankan Fish Ambul Thiyal on Instagram @zameek_vlog.
+- **YouTube community post** - publishing Christmas Special Kiribath with Lunu Miris on YouTube @ZAMEEKVLOG.
+- **Blogger and AdSense readiness** - publishing About, Privacy Policy and Contact pages, adding a correct ads.txt file, and planning daily original, detailed recipes before the next review.
+- **Title, description and hashtags** - writing clear, search-friendly titles and descriptions with relevant hashtags.
+- **Social promotion** - promoting Zameek Vlog across YouTube, TikTok, Instagram, Facebook, Threads and Blogger; promotion videos for restaurants/businesses discussed individually.
+
+## Skills used today - 26 December 2026
+
+Today's video topics: **Chicken Manchurian** (script) and **Polos Curry** (TikTok)
+
+- **Duplicate check first** - checking YouTube and TikTok before posting, so the same recipe video is not uploaded twice.
+- **YouTube agent skills** - installing and verifying YouTube agent skills (script, SEO, Shorts, packaging) for Zameek Vlog planning.
+- **Sinhala script writing** - generating a Sinhala Chicken Manchurian script with title and thumbnail text.
+- **No-pork recipe rule** - keeping pork recipes and ingredients out of all posts and videos.
+- **WhatsApp channel recipe post** - publishing a Chicken Manchurian recipe on the Zameek Vlog WhatsApp channel.
+- **TikTok recipe video** - publishing a Polos Curry (young jackfruit) vertical video on TikTok @zameek.
+- **X promotion** - sharing the latest Zameek Vlog YouTube recipe video link on X @zameek1010.
+- **LinkedIn promotion** - publishing a Zameek Vlog Sri Lanka food and travel promotion post on LinkedIn.
+- **Title, description and hashtags** - writing clear, search-friendly titles and descriptions with relevant hashtags.
+- **Social promotion** - promoting Zameek Vlog across YouTube, TikTok, Instagram, Facebook, Threads, WhatsApp, X and Blogger; promotion videos for restaurants/businesses discussed individually.
+
 ## Daily workflow checklist
 
 1. Choose the recipe / video topic.
