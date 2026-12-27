@@ -59,6 +59,22 @@ Today's video topics: **Chicken Manchurian** (script) and **Polos Curry** (TikTo
 - **Title, description and hashtags** - writing clear, search-friendly titles and descriptions with relevant hashtags.
 - **Social promotion** - promoting Zameek Vlog across YouTube, TikTok, Instagram, Facebook, Threads, WhatsApp, X and Blogger; promotion videos for restaurants/businesses discussed individually.
 
+## Skills used today - 27 December 2026
+
+Today's topics: **Zameek Vlog website launch**, **Sri Lankan Egg Curry** (Instagram) and **Chicken Kottu Roti** (TikTok)
+
+- **Duplicate check first** - checking each platform before posting, so the same content is not uploaded twice.
+- **Website building** - building an English Zameek Vlog website with latest videos, recipe cards, street food and travel, about Chef Zameek, links to 9 platforms, and a promotion-videos section for restaurants and businesses.
+- **Short link and QR code** - creating the short link https://is.gd/zameekvlog and a QR code for it, so the website is easy to share.
+- **Resume QR update** - replacing the old non-working QR code on the resume with the working website QR code.
+- **NotebookLM summary** - creating an English "Zameek Vlog - Social Media" notebook from YouTube, TikTok, Facebook, X, LinkedIn, Blogger and GitHub sources for website-ready summaries.
+- **Website promotion** - promoting the new website with an image on Facebook Zameek Studio, Instagram, Threads, LinkedIn, YouTube community, TikTok, Blogger and X.
+- **Instagram recipe post** - publishing Sri Lankan Egg Curry (Biththara Curry) with precise quantities on Instagram @zameek_vlog.
+- **TikTok recipe video** - publishing a Chicken Kottu Roti vertical video on TikTok @zameek.
+- **No-pork recipe rule** - keeping pork recipes and ingredients out of all posts and videos.
+- **Title, description and hashtags** - writing clear, search-friendly titles, captions and descriptions with relevant hashtags for each post.
+- **Social promotion** - promoting Zameek Vlog across YouTube, TikTok, Instagram, Facebook, Threads, X and Blogger; promotion videos for restaurants/businesses discussed individually.
+
 ## Daily workflow checklist
 
 1. Choose the recipe / video topic.
