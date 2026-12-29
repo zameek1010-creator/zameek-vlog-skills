@@ -91,6 +91,24 @@ Today's topics: **Sri Lankan Chicken Curry** (Instagram), **Sri Lankan Prawn Cur
 - **Title, description and hashtags** - writing clear, search-friendly titles, captions and descriptions with relevant hashtags for each post.
 - **Social promotion** - promoting Zameek Vlog across YouTube, TikTok, Instagram, Facebook, Threads, X and Blogger; promotion videos for restaurants/businesses discussed individually.
 
+## Skills used today - 29 December 2026
+
+Today's topics: **Sri Lankan Wambatu Moju / Brinjal Moju** (Instagram and TikTok), **Sri Lankan Seeni Sambol** (WhatsApp channel) and **AI content workflow setup**
+
+- **Duplicate check first** - checking each platform before posting, so the same recipe is not uploaded twice.
+- **Instagram recipe post** - publishing Sri Lankan Wambatu Moju (Brinjal Moju) with an image and precise quantities on Instagram @zameek_vlog.
+- **TikTok recipe video** - publishing an 18-second vertical Sri Lankan Wambatu Moju video on TikTok @zameek, with an AI label.
+- **Trending background music** - adding TikTok library music at low volume (-12 dB) under the recipe video, so the voice stays clear.
+- **WhatsApp channel recipe post** - publishing a Sri Lankan Seeni Sambol recipe on the Zameek Vlog WhatsApp channel after re-checking the latest channel update.
+- **ChatGPT content workflow** - setting up ChatGPT Plus for Zameek Vlog script and content planning, with auto-renewal cancelled.
+- **Connected content tools** - connecting GitHub, Gmail, Google Calendar, Google Contacts, Google Drive, Health and Upload-Post in ChatGPT for faster content planning.
+- **Upload-Post setup** - connecting Instagram @zameek_vlog in Upload-Post alongside Facebook and YouTube for cross-platform publishing; TikTok left unconnected on the free plan.
+- **Brand memory rules** - saving Zameek Vlog social links, promotion-video work, the no-pork rule, and no Open Kitchen mention in WhatsApp/X as standing content rules.
+- **Follow-back cleanup** - checking a small daily batch of TikTok accounts and unfollowing only clear personal non-follow-backs, keeping mutual, business and blue-tick accounts.
+- **No-pork recipe rule** - keeping pork recipes and ingredients out of all posts and videos.
+- **Title, description and hashtags** - writing clear, search-friendly titles, captions and descriptions with relevant hashtags for each post.
+- **Social promotion** - promoting Zameek Vlog across YouTube, TikTok, Instagram, Facebook, Threads, WhatsApp, X and Blogger; promotion videos for restaurants/businesses discussed individually.
+
 ## Daily workflow checklist
 
 1. Choose the recipe / video topic.
