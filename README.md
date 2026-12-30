@@ -109,6 +109,24 @@ Today's topics: **Sri Lankan Wambatu Moju / Brinjal Moju** (Instagram and TikTok
 - **Title, description and hashtags** - writing clear, search-friendly titles, captions and descriptions with relevant hashtags for each post.
 - **Social promotion** - promoting Zameek Vlog across YouTube, TikTok, Instagram, Facebook, Threads, WhatsApp, X and Blogger; promotion videos for restaurants/businesses discussed individually.
 
+## Skills used today - 30 December 2026
+
+Today's topic: **Peri Peri BBQ Chicken** (TikTok, Instagram Reel, Facebook Reel, Threads, Blogger and X) and **recipe video workflow**
+
+- **Duplicate check first** - checking each platform before posting, so the same recipe is not uploaded twice.
+- **Reference video method** - making an about 30-second vertical recipe video following a reference video style, with the full preparation sequence.
+- **Script in ChatGPT** - writing the recipe script in ChatGPT before making the video.
+- **Sinhala voiceover only** - generating the Sinhala voiceover in Google AI Studio, with no English voiceover.
+- **English on-screen text** - keeping all on-screen text in English (not Sinhala letters), running in the background with every ingredient, quantity, step and timing.
+- **Approval before posting** - showing the finished video for approval first, and posting only after approval; a video that is not approved is not shared.
+- **TikTok recipe video** - publishing the approved Peri Peri BBQ Chicken video on TikTok @zameek, with an AI label.
+- **Trending background music** - adding latest/trending TikTok library music at low volume, using a different sound each day and not reusing the same audio daily.
+- **Cross-platform publishing** - sharing the same approved recipe as an Instagram Reel, a Facebook Reel with the AI label verified, a Threads post, a Blogger recipe post, and an X post with the TikTok link.
+- **Natural hand skills** - for dough recipes, showing natural hand skills with dough hand-stretched, not rolled.
+- **No-pork recipe rule** - keeping pork recipes and ingredients out of all posts and videos.
+- **Title, description and hashtags** - writing clear, search-friendly titles, captions and descriptions with relevant hashtags for each post.
+- **Social promotion** - promoting Zameek Vlog across YouTube, TikTok, Instagram, Facebook, Threads, WhatsApp, X and Blogger; promotion videos for restaurants/businesses discussed individually.
+
 ## Daily workflow checklist
 
 1. Choose the recipe / video topic.
