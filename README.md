@@ -127,16 +127,33 @@ Today's topic: **Peri Peri BBQ Chicken** (TikTok, Instagram Reel, Facebook Reel,
 - **Title, description and hashtags** - writing clear, search-friendly titles, captions and descriptions with relevant hashtags for each post.
 - **Social promotion** - promoting Zameek Vlog across YouTube, TikTok, Instagram, Facebook, Threads, WhatsApp, X and Blogger; promotion videos for restaurants/businesses discussed individually.
 
+## Skills used today - 31 December 2026
+
+Today's topic: **Naan Rotti** (reference-video study and video quality check) and **Zameek Vlog voice / live workflow**
+
+- **Duplicate check first** - checking this repository and each platform before posting, so the same content is not uploaded twice.
+- **Reference video study** - studying the reference video properly before generating, noting every action in order so credits are not wasted guessing.
+- **Natural tandoor hand skills** - chef seen working, naan hand-stretched (not rolled), roti placed on a pillow into the tandoor, puffing lifted on the skewer (not hand-slapping), round shape, and no still photo.
+- **Natural look check** - rejecting versions that look AI-made or low quality, and keeping only natural, real-looking hand skills.
+- **AI video tool comparison** - testing the same Naan Rotti prompt/shot plan across AI video tools and comparing quality before choosing one.
+- **Shot plan first** - writing the prompt and shot plan before generation, with Sinhala voiceover only and all on-screen text in English.
+- **Approval before posting** - showing the finished video for approval first; a rejected video is not shared or posted.
+- **Voice preview** - preparing a warm chef voice preview for future recipe narration.
+- **Own live planning** - planning a short live presented by the chef himself, with title, script and comment replies prepared in advance.
+- **No-pork recipe rule** - keeping pork recipes and ingredients out of all posts and videos.
+- **Title, description and hashtags** - writing clear, search-friendly titles, captions and descriptions with relevant hashtags for each post.
+- **Social promotion** - promoting Zameek Vlog across YouTube, TikTok, Instagram, Facebook, Threads, WhatsApp, X and Blogger; promotion videos for restaurants/businesses discussed individually.
+
 ## Daily workflow checklist
 
-1. Choose the recipe / video topic.
-2. Write the Sinhala script.
-3. Prepare the male voice narration.
-4. Create and edit the video.
-5. Make the thumbnail.
-6. Write the title, description and hashtags.
-7. Upload to YouTube.
-8. Upload / share on TikTok.
-9. Publish the recipe on Blogger.
-10. Promote on Instagram, Facebook and other social media.
-11. Update this GitHub repository daily with the skills used that day.
+1. Choose today's Sri Lankan recipe topic.
+2. Check duplicate first - search each platform for the same recipe before posting.
+3. Prepare a clear food image or vertical video with the Zameek Vlog brand visible.
+4. Write a short, easy-to-follow recipe with ingredients, quantities, steps and timing.
+5. Keep pork recipes and ingredients out of all posts and videos.
+6. Write a clear, search-friendly title, caption and description with relevant hashtags.
+7. Add trending background music at low volume for TikTok videos, with the voice still clear.
+8. Add the AI label on TikTok AI videos.
+9. Publish to the planned platforms only after approval.
+10. Promote Zameek Vlog across YouTube, TikTok, Instagram, Facebook, Threads, WhatsApp, X and Blogger.
+11. Update this skills file with what was used today.
