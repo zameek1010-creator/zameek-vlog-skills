@@ -175,3 +175,14 @@ Today's topics: **Kiribath with Lunu Miris** (Snapchat daily recipe), **Chicken 
 9. Publish to the planned platforms only after approval.
 10. Promote Zameek Vlog across YouTube, TikTok, Instagram, Facebook, Threads, WhatsApp, X and Blogger; promotion videos for restaurants/businesses discussed individually.
 11. Update this skills file with what was used today.
+
+## Skills used today - 2 January 2027 (2027-01-02)
+
+- **Pomelli** - using Pomelli for today's Zameek Vlog content.
+- **LinkedIn** - preparing/promoting today's content for LinkedIn.
+- **Face video** - making a face video for today's post.
+- **Chicken Pizza** - today's recipe topic is Chicken Pizza.
+
+
+
+
