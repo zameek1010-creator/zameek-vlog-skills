@@ -144,6 +144,24 @@ Today's topic: **Naan Rotti** (reference-video study and video quality check) an
 - **Title, description and hashtags** - writing clear, search-friendly titles, captions and descriptions with relevant hashtags for each post.
 - **Social promotion** - promoting Zameek Vlog across YouTube, TikTok, Instagram, Facebook, Threads, WhatsApp, X and Blogger; promotion videos for restaurants/businesses discussed individually.
 
+## Skills used today - 1 January 2027
+
+Today's topics: **Kiribath with Lunu Miris** (Snapchat daily recipe), **Chicken Chopsuey Rice** (Sinhala voiceover edit review) and **recipe video text / sound workflow**
+
+- **Duplicate check first** - checking this repository and each platform before posting, so the same content is not uploaded twice; checking the app before any repost when live status is unconfirmed.
+- **Snapchat daily recipe** - adding Snapchat @zameek1010 to the daily recipe posts, starting with Kiribath with Lunu Miris for the New Year.
+- **Chicken Chopsuey Rice edit review** - reviewing the Sinhala voiceover edit before posting, noting the change wanted, and holding it unposted until approval.
+- **Colourful animated English text** - keeping all on-screen text in English, colourful and animated, with every ingredient, quantity, step and timing.
+- **Text sounds** - adding short text/pop sounds when on-screen text appears, so each step is easy to follow.
+- **Footage synced to audio** - showing the ingredient or action at the moment the voiceover mentions it, for example vegetables while vegetables are named.
+- **Sinhala voiceover only** - keeping the voiceover in Sinhala, with English on-screen text (not Sinhala letters).
+- **Approval before posting** - showing the finished video for approval first; a video that needs a change is not posted yet.
+- **Next-day planning** - agreeing the next daily recipe topic in advance (Chicken Pizza) so ingredients and script are ready.
+- **Trending background music** - for TikTok recipe videos, adding latest/trending library music at low volume, using a different sound each day.
+- **No-pork recipe rule** - keeping pork recipes and ingredients out of all posts and videos.
+- **Title, description and hashtags** - writing clear, search-friendly titles, captions and descriptions with relevant hashtags for each post.
+- **Social promotion** - promoting Zameek Vlog across YouTube, TikTok, Instagram, Facebook, Threads, WhatsApp, Snapchat, X and Blogger; promotion videos for restaurants/businesses discussed individually.
+
 ## Daily workflow checklist
 
 1. Choose today's Sri Lankan recipe topic.
@@ -155,5 +173,5 @@ Today's topic: **Naan Rotti** (reference-video study and video quality check) an
 7. Add trending background music at low volume for TikTok videos, with the voice still clear.
 8. Add the AI label on TikTok AI videos.
 9. Publish to the planned platforms only after approval.
-10. Promote Zameek Vlog across YouTube, TikTok, Instagram, Facebook, Threads, WhatsApp, X and Blogger.
+10. Promote Zameek Vlog across YouTube, TikTok, Instagram, Facebook, Threads, WhatsApp, X and Blogger; promotion videos for restaurants/businesses discussed individually.
 11. Update this skills file with what was used today.
